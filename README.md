@@ -46,7 +46,7 @@ Mushroom-Classification/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone "git@github.com:fafano/mushroom-classification.git"
 cd Mushroom-Classification
 ```
 
